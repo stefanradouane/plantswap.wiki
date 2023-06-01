@@ -1,14 +1,12 @@
 ## Inleiding
-[...]() <br>
-[...]() <br>
+[Voorwoord]() <br>
+[Inleiding Design Rationale]() <br>
 
 [Achtergrondinformatie]() <br>
-
 
 [Verwijzing Briefing]() <br>
 
 [Plan Van Aanpak]() <br>
-
 <br>
 
 ## Probleemanalyse
@@ -16,6 +14,7 @@
 [Probleemstelling]() <br>
 
 [Gebruikersbehoeften]() <br>
+[Doelgroep]() <br>
 
 [Relatie Met Briefing]() <br>
 
@@ -37,8 +36,8 @@
 
 ## Ontwerpbeslissingen
 
-[Belangrijkste beslissingen en keuzes]() <br>
-[Onderbouwing beslissingen]() <br>
+[Belangrijkste Beslissingen En Keuzes]() <br>
+[Onderbouwing Beslissingen]() <br>
 
 [Referentie Briefing]() <br>
 
