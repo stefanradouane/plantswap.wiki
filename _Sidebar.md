@@ -24,6 +24,8 @@
 ## Ontwerpdoelen
 
 [Doelstelling]() <br>
+[Verwachtingen]() <br>
+
 [Relatie Met Briefing]() <br>
 
 <br>
