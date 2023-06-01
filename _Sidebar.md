@@ -1,11 +1,16 @@
+## Startschot 
+[Introductie]() <br>
+
+<br>
 
 ## Sprint 1
-[...]() <br>
-
 [Briefing]() <br>
+
+[Plan Van Aanpak]()<br>
+
 [Debriefing]() <br>
 
-[...]() <br>
+[Evaluatie]()<br>
 
 <br>
 
