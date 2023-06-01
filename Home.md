@@ -1,1 +1,7 @@
-Wiki.
+### Design Rationale
+
+![...]()
+
+
+...
+
