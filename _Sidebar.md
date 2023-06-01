@@ -1,7 +1,9 @@
 ## Sprint 1
-[Inleiding]() <br>
-[...]() <br>
-[...]() <br>
+[Inleiding]()
+
+[Plan Van Aanpak]()
+
+
 
 ## Sprint 2
 [...]() <br>
