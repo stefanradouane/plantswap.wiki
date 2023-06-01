@@ -1,7 +1,10 @@
+
 ## Sprint 1
-[Inleiding]() <br>
 [...]() <br>
-[...]() <br>
+
+[Briefing]() <br>
+[Debriefing]() <br>
+
 [...]() <br>
 
 <br>
