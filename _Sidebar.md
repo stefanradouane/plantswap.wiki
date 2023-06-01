@@ -4,11 +4,11 @@
 <br>
 
 ## Sprint 1
-[Briefing]() <br>
+[Briefing](https://github.com/stefanradouane/plantswap/wiki/Sprint-1-Briefing) <br>
 
-[Plan Van Aanpak]()<br>
+[Plan Van Aanpak](https://github.com/stefanradouane/plantswap/wiki/Sprint-1-Plan-Van-Aanpak)<br>
 
-[Debriefing]() <br>
+[Debriefing](https://github.com/stefanradouane/plantswap/wiki/Sprint-1-Debriefing) <br>
 
 [Evaluatie]()<br>
 
