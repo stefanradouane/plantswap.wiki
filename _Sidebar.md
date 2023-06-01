@@ -54,6 +54,6 @@
 
 ## Conclusie 
 
-[Samenvatting Van Belangrijke Punten En Inzichten]() <br>
-[Mogelijke Toekomstige Verbeteringen Of Aanbevelingen]() <br>
+[Samenvatting Belangrijke Punten En Inzichten]() <br>
+[Toekomstige Verbeteringen Of Aanbevelingen]() <br>
 
