@@ -7,6 +7,7 @@
 [Verwijzing Briefing]() <br>
 
 [Plan Van Aanpak]() <br>
+
 <br>
 
 ## Probleemanalyse
@@ -24,6 +25,8 @@
 
 [Doelstelling]() <br>
 [Relatie Met Briefing]() <br>
+
+<br>
 
 ## Ontwerpconcepten
 
