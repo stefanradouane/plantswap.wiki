@@ -1,41 +1,19 @@
-## Startschot 
-[Introductie]() <br>
+## Inleiding
+[...]() <br>
+[...]() <br>
+
+[Achtergrondinformatie]() <br>
+
+[Verwijzing Briefing]() <br>
+[Plan Van Aanpak]() <br>
+[Verwijzing Debriefing() <br>
 
 <br>
 
-## Sprint 1
-[Briefing](https://github.com/stefanradouane/plantswap/wiki/Sprint-1-Briefing) <br>
+## Probleemanalyse
 
-[Plan Van Aanpak](https://github.com/stefanradouane/plantswap/wiki/Sprint-1-Plan-Van-Aanpak)<br>
-
-[Debriefing](https://github.com/stefanradouane/plantswap/wiki/Sprint-1-Debriefing) <br>
-
-[Evaluatie]()<br>
+[Probleemstelling]() <br>
+[Gebruikersbehoeften]() <br>
 
 <br>
 
-## Sprint 2
-[...]() <br>
-[...]() <br>
-[...]() <br>
-
-<br>
-
-## Sprint 3
-[...]() <br>
-[...]() <br>
-[...]() <br>
-
-<br>
-
-## Sprint 4
-[...]() <br>
-[...]() <br>
-[...]() <br>
-
-<br>
-
-## Sprint 5
-[...]() <br>
-[...]() <br>
-[...]() <br>
