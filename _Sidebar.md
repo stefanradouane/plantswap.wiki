@@ -1,5 +1,5 @@
 ## Inleiding
-[Voorwoord]() <br>
+[Voorwoord](https://github.com/stefanradouane/plantswap/wiki/Voorwoord) <br>
 
 [Inleiding Design Rationale]() <br>
 
