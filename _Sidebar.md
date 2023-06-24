@@ -1,5 +1,6 @@
 ## Inleiding
 [Voorwoord]() <br>
+
 [Inleiding Design Rationale]() <br>
 
 [Achtergrondinformatie]() <br>
@@ -15,6 +16,7 @@
 [Probleemstelling]() <br>
 
 [Gebruikersbehoeften]() <br>
+
 [Doelgroep]() <br>
 
 [Relatie Met Briefing]() <br>
@@ -24,6 +26,7 @@
 ## Ontwerpdoelen
 
 [Doelstelling]() <br>
+
 [Verwachtingen]() <br>
 
 [Relatie Met Briefing]() <br>
@@ -33,6 +36,7 @@
 ## Ontwerpconcepten
 
 [Ontwerpideeën]() <br>
+
 [Presentatie Concepten]() <br>
 
 [Relatie Met Briefing]() <br>
@@ -42,6 +46,7 @@
 ## Ontwerpbeslissingen
 
 [Belangrijkste Beslissingen En Keuzes]() <br>
+
 [Onderbouwing Beslissingen]() <br>
 
 [Referentie Briefing]() <br>
@@ -51,7 +56,9 @@
 ## Evaluatie en Feedback
 
 [Debriefing En Discussiepunten]() <br>
+
 [Verwerking Van Feedback]() <br>
+
 [Aanpassingen En Iteraties]() <br>
 
 <br>
@@ -59,5 +66,6 @@
 ## Conclusie 
 
 [Samenvatting Belangrijke Punten En Inzichten]() <br>
+
 [Toekomstige Verbeteringen Of Aanbevelingen]() <br>
 
