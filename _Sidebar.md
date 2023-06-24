@@ -1,7 +1,7 @@
 ## Inleiding
 [Voorwoord](https://github.com/stefanradouane/plantswap/wiki/Voorwoord) <br>
 
-[Inleiding Design Rationale]() <br>
+[Inleiding Design Rationale](https://github.com/stefanradouane/plantswap/wiki/Inleiding-Design-Rationale) <br>
 
 [Achtergrondinformatie]() <br>
 
