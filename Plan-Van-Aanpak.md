@@ -89,8 +89,6 @@ Introducerende beschrijvende tekst.
 
 <br>
 
-### Planning
-
 Week 1 
  - Maandag
  - Dinsdag
