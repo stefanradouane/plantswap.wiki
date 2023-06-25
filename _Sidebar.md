@@ -3,7 +3,7 @@
 
 [Inleiding Design Rationale](https://github.com/stefanradouane/plantswap/wiki/Inleiding-Design-Rationale) <br>
 
-[Achtergrondinformatie]() <br>
+[Achtergrondinformatie](https://github.com/stefanradouane/plantswap/wiki/Achtergrondinformatie) <br>
 
 [Briefing]() <br>
 
