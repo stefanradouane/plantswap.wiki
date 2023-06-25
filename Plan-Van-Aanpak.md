@@ -2,9 +2,6 @@
 Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Plan Van Aanpak".
 
 <br>
-<br>
-
-<br>
 
 ###### Secundaire Titel.
 ### Primaire Titel.
@@ -90,51 +87,61 @@ Verantwoordelijkheden
 ### Planning
 Introducerende beschrijvende tekst.
 
+<br>
+
 ### Planning
 
-- Week 1
-  - Maandag
-  - Dinsdag
-    - Start project.
-  - Woensdag
-    - Briefing op locatie opdrachtgever.
-  - Donderdag
-  - Vrijdag
+Week 1 
+ - Maandag
+ - Dinsdag
+   - Start project.
+ - Woensdag
+   - Briefing op locatie opdrachtgever.
+ - Donderdag
+ - Vrijdag
 
-- Week 2
-  - Maandag
-  - Dinsdag
-  - Woensdag
-  - Donderdag
-    - Prototype 1 presenteren aan opdrachtgever.
-  - Vrijdag
+<br>
 
-- Week 3
-  - Maandag
-  - Dinsdag
-  - Woensdag
-    - Prototype 2 presenteren aan opdrachtgever.
-  - Donderdag
-  - Vrijdag
+Week 2
+ - Maandag
+ - Dinsdag
+ - Woensdag
+ - Donderdag
+   - Prototype 1 presenteren aan opdrachtgever.
+ - Vrijdag
 
-- Week 4
-  - Maandag
-  - Dinsdag
-  - Woensdag
-  - Donderdag
-    - Prototype 3 presenteren aan opdrachtgever.
-  - Vrijdag
+<br>
 
-- Week 5
-  - Maandag
-  - Dinsdag
-  - Woensdag
-  - Donderdag
-    - Eindresultaat presenteren aan opdrachtgever.
-  - Vrijdag
-    - Einde project.
+Week 3
+ - Maandag
+ - Dinsdag
+ - Woensdag
+   - Prototype 2 presenteren aan opdrachtgever.
+ - Donderdag
+ - Vrijdag
+<br>
 
+Week 4
+ - Maandag
+ - Dinsdag
+ - Woensdag
+ - Donderdag
+   - Prototype 3 presenteren aan opdrachtgever.
+ - Vrijdag
 
+<br>
+
+Week 5
+ - Maandag
+ - Dinsdag
+ - Woensdag
+ - Donderdag
+   - Eindresultaat presenteren aan opdrachtgever.
+ - Vrijdag
+   - Einde project.
+
+<br>
+<br>
 
 
 
