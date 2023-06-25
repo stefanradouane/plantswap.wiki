@@ -28,10 +28,14 @@ De uitdaging voor dit project is het ontwerpen en ontwikkelen van een "Plant ide
 
 ###### Secundaire Titel.
 ### Primaire Titel.
+
+###### User Story 1.
 Als Buurtbewoner van Amsterdam Oost, wil ik aan de hand van een foto van mijn gestekte plant, meer informatie over een plant kunnen vinden. 
 
+###### User Story 2.
 Als Buurtbewoner van Amsterdam Oost, wil ik aan de hand van een foto van mijn gestekte plant, relevante informatie toe kunnen voegen tijdens het aanmelden van mijn gestekte plant. 
 
+###### User Story 3.
 Als Buurtbewoner van Amsterdam Oost, wil ik aan de hand van een foto van een plant, meer informatie over deze plant kunnen vinden, zodat ik kan bepalen of het een interessante plant is om een stek van te kweken. 
 
 <br>
