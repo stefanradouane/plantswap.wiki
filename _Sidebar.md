@@ -5,7 +5,7 @@
 
 [Achtergrondinformatie](https://github.com/stefanradouane/plantswap/wiki/Achtergrondinformatie) <br>
 
-[Briefing]() <br>
+[Briefing](https://github.com/stefanradouane/plantswap/wiki/Briefing) <br>
 
 [Debriefing]() <br>
 
