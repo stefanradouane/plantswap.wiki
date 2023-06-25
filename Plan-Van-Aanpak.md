@@ -8,13 +8,13 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 ###### Secundaire Titel.
 ### Primaire Titel.
-Waaronder het project "Plant Swap". "Plant Swap" is de naam van de applicatie die is ontwikkelt voor de "stekjeskast". Deze applicatie biedt buurtbewoners de mogelijkheid om gestekte planten in een digitale omgeving te ruilen met planten van andere bewoners uit de buurt.
+"Plant Swap" is de naam van de applicatie die is ontwikkeld voor de "stekjeskast". Deze applicatie biedt buurtbewoners de mogelijkheid om gestekte planten in een digitale omgeving te ruilen met planten van andere buurtbewoners.
 
-Het doel van de "stekjeskast" is om meer bezoekers naar de bibliotheek te trekken en tegelijkertijd bewoners van de buurt met elkaar te verbinden.
+Het doel van de "stekjeskast" is om meer bezoekers naar de bibliotheek te trekken en tegelijkertijd buurtbewoners met elkaar te verbinden.
 
-De applicatie heeft als doel om het proces, voor het ruilen van een plant te vereenvoudigen en fungeert als bron vol waardevolle informatie over het onderhouden en verzorgen van verschillende soorten planten. Zo wil "Plant Swap" ervoor zorgen dat informatie over het onderhouden en verzorgen van planten toegankelijker is, waardoor planten minder vaak afsterven, waardoor er minder vaak een nieuwe plant gekocht hoeft te worden. Dit bevordert niet enkel de duurzaamheid, maar ook de kennis en nog belangrijker, de waardering voor de "Groene juwelen" van de natuur.
+De applicatie heeft tot doel het proces van het ruilen van een plant te vereenvoudigen. Daarnaast fungeert het als een bron vol waardevolle informatie over het onderhouden en verzorgen van verschillende soorten planten. "Plant Swap" wil er zo voor zorgen dat informatie over het onderhouden en verzorgen van planten toegankelijker wordt. Hierdoor sterven planten minder vaak af, waardoor men minder vaak nieuwe planten hoeft te kopen. Dit bevordert niet alleen de duurzaamheid, maar ook de kennis en, nog belangrijker, de waardering voor de "groene juwelen" van de natuur.
 
-Voor de "Plant Swap" applicatie, is Buurtcampus Oost op zoek naar een partij, die een "Plant identificeer" functionaliteit zou kunnen ontwikkelen, die het proces voor het aanmelden van een plant vereenvoudigt. Deze functionaliteit stelt gebruikers in staat om aan de hand van een afbeelding van een plant, bijpassende informatie toe te kunnen voegen bij het aanmelden van een plant.
+Voor de "Plant Swap" applicatie is Buurtcampus Oost op zoek naar een partij die een "Plant Identificeer" functionaliteit zou kunnen ontwikkelen om het proces van het aanmelden van een plant te vereenvoudigen. Deze functionaliteit stelt gebruikers in staat om, aan de hand van een afbeelding van een plant, bijpassende informatie toe te voegen bij het aanmelden van een plant.
 
 <br>
 <br>
@@ -37,7 +37,7 @@ Vanuit de Minor Web Design And Development, hebben wij deze opdracht aangenomen,
 
 ###### Secundaire Titel.
 ### Werkwijze.
-Beschrijvende tekst, waarin de disciplines uit het team worden geïntroduceerd.
+Introducerende beschrijvende tekst.
 
 <br>
 
@@ -57,9 +57,9 @@ Dave
 ###### Creative Front- End Developer.
 
 Verantwoordelijkheden
-- Verantwoordelijkheid 1
-- Verantwoordelijkheid 2
-- Verantwoordelijkheid 3
+- Werken met ontwerpers om de visuele aspecten van een website te realiseren.
+- Het coderen en implementeren van webpagina's en gebruikersinterfaces.
+- Het zorgen voor de responsiviteit van de website op verschillende schermen en apparaten.
 
 <br>
 
@@ -68,18 +68,72 @@ Menno
 ###### Front- End Developer.
 
 Verantwoordelijkheden
-- Verantwoordelijkheid 1
-- Verantwoordelijkheid 2
-- Verantwoordelijkheid 3
+- Werken met ontwerpers om de visuele aspecten van een website te realiseren.
+- Het coderen en implementeren van webpagina's en gebruikersinterfaces.
+- Het zorgen voor de responsiviteit van de website op verschillende schermen en apparaten.
+
+<br>
 
 Stefan
 
 ###### Fullstack Developer.
 
 Verantwoordelijkheden
-- Verantwoordelijkheid 1
-- Verantwoordelijkheid 2
-- Verantwoordelijkheid 3
+- Werken met ontwerpers om de visuele aspecten van een website te realiseren.
+- Het coderen en implementeren van webpagina's en gebruikersinterfaces.
+- Het zorgen voor de responsiviteit van de website op verschillende schermen en apparaten.
+
+<br>
+<br>
+
+###### Secundaire Titel.
+### Planning
+Introducerende beschrijvende tekst.
+
+### Planning
+
+- Week 1
+  - Maandag
+  - Dinsdag
+    - Start project.
+  - Woensdag
+    - Briefing op locatie opdrachtgever.
+  - Donderdag
+  - Vrijdag
+
+- Week 2
+  - Maandag
+  - Dinsdag
+  - Woensdag
+  - Donderdag
+    - Prototype 1 presenteren aan opdrachtgever.
+  - Vrijdag
+
+- Week 3
+  - Maandag
+  - Dinsdag
+  - Woensdag
+    - Prototype 2 presenteren aan opdrachtgever.
+  - Donderdag
+  - Vrijdag
+
+- Week 4
+  - Maandag
+  - Dinsdag
+  - Woensdag
+  - Donderdag
+    - Prototype 3 presenteren aan opdrachtgever.
+  - Vrijdag
+
+- Week 5
+  - Maandag
+  - Dinsdag
+  - Woensdag
+  - Donderdag
+    - Eindresultaat presenteren aan opdrachtgever.
+  - Vrijdag
+    - Einde project.
+
 
 
 
