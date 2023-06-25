@@ -3,7 +3,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 <br>
 
-###### Achtergrondinformatie
+###### Achtergrondinformatie.
 ### Verbindend Leren voor een Duurzame en Inclusieve Buurt.
 De opdrachtgever van dit project is Buurtcampus Oost. Buurtcampus Oost is een initiatief van de Hogeschool van Amsterdam en de Openbare Bibliotheek Amsterdam. Het is bedoeld als een toegankelijke plaats waar een ieder zich uitgenodigd voelt om kennis op te doen en te delen. Het doel van Buurtcampus Oost is om samen met haar gemeenschap de buurt duurzamer en inclusiever te maken. 
 
@@ -12,6 +12,7 @@ Buurtcampus Oost brengt de kennis van, buurtbewoners en experts samen, en bundel
 <br>
 <br>
 
+###### Secundaire titel.
 ### Groene Juwelen Delen en Verbinden in de Buurt.
 Waaronder het project "Plant Swap". "Plant Swap" is de naam van de applicatie die is ontwikkelt voor de "stekjeskast". Deze applicatie biedt buurtbewoners de mogelijkheid om gestekte planten in een digitale omgeving te ruilen met planten van andere bewoners uit de buurt. 
 
@@ -22,6 +23,7 @@ De applicatie heeft als doel om het proces, voor het ruilen van een plant te ver
 <br>
 <br>
 
+###### Secundaire titel.
 ### Het vereenvoudigen van het proces voor een naadloze ruilervaring.
 Voor de "Plant Swap" applicatie, is Buurtcampus Oost op zoek naar een partij, die een "Plant identificeer" functionaliteit zou kunnen ontwikkelen, die het proces voor het aanmelden van een plant vereenvoudigt. Deze functionaliteit stelt gebruikers in staat om aan de hand van een afbeelding van een plant, bijpassende informatie toe te kunnen voegen bij het aanmelden van een plant. 
 
