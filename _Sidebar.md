@@ -7,7 +7,7 @@
 
 [Briefing](https://github.com/stefanradouane/plantswap/wiki/Briefing) <br>
 
-[Debriefing]() <br>
+[Debriefing](https://github.com/stefanradouane/plantswap/wiki/Debriefing) <br>
 
 [Plan Van Aanpak]() <br>
 
