@@ -11,6 +11,4 @@ Het vormt de verbindende schakel tussen de creative en rationele aspecten van he
 
 Het belang van een Design Rationale kan niét genoeg benadrukt worden. Het stelt ons namelijk in staat om duidelijk begrip te krijgen van de context van het project, en deze transparant door te communiceren naar alle belanghebbenden binnen het project. 
 
-<br>
-
 In de aankomende hoofdstukken van deze Design rationale, zullen we stapsgewijs het denkproces achter ons ontwerp onthullen en behandelen we de probleemanalyse, ontwerpdoelen, ontwerpvoorstellen en ontwerpbeslissingen. 
