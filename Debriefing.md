@@ -67,7 +67,7 @@ Bij dit project horen de volgende randvoorwaarden.
 <br>
 
 Doorlooptijd : Circa 5 weken. <br>
-Feedbackrondes : 5 <br>
+Feedbackrondes : 5. <br>
 
 ###### Verloop van het project.
 
