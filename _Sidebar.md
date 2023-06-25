@@ -5,7 +5,8 @@
 
 [Achtergrondinformatie]() <br>
 
-[Verwijzing Briefing]() <br>
+[Briefing]() <br>
+[Debriefing]() <br>
 
 [Plan Van Aanpak]() <br>
 
