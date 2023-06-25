@@ -3,7 +3,7 @@ De inleidende tekst, aan het begin van dit document, waarin de context van het w
 
 <br>
 
-###### Ons voorwoord.
+###### Voorwoord.
 ### Het resultaat van intensieve inspanningen en een créatieve samenwerking.
 De Design Rationale. Dit document legt niet enkel de beslissingen van het ontwerp vast, maar ook de redenering erachter. Het is een instrument dat ons in staat stelt om onze ontwerpvisie door te communiceren en te beargumenteren, samen met anderen te betrekken bij ons creatieve proces. 
 
