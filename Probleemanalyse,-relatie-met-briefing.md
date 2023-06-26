@@ -74,6 +74,3 @@ Het proces voor het aanmelden en ruilen van een plant is uitgebreid, waardoor he
 
 <br>
 <br>
-
-<br>
-<br>
