@@ -21,9 +21,9 @@
 
 ## Ontwerpdoelen
 
-[Doelstelling]() <br>
+[Doelstelling](https://github.com/stefanradouane/plantswap/wiki/Doelstelling) <br>
 
-[Verwachtingen]() <br>
+[Verwachtingen](https://github.com/stefanradouane/plantswap/wiki/Verwachtingen) <br>
 
 [Relatie Met Briefing]() <br>
 
