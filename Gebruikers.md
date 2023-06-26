@@ -19,6 +19,8 @@ Lisa <br>
 20 jaar oud <br>
 Studente <br>
 
+###### Biografie.
+
 Lisa is een 22 jaar oude studente die afgelopen schooljaar is begonnen met haar nieuwe studie. Lisa woont in een studentenflat en heeft niet zo lang geleden interesse gekregen in planten. Ze heeft al een paar planten in haar kamer, maar zou graag nieuwe planten willen zonder daarvoor te hoeven betalen.
 
 <br>
@@ -33,6 +35,8 @@ Mark <br>
 30 Jaar oud <br>
 Professor <br>
 
+###### Biografie.
+
 Mark is een 30 jaar oude professor, die in de buurt van de Openbare Bibliotheek Amsterdam woont. Hij heeft gehoord over de "Plant Swap" "Stekjeskast" en is geïnteresseerd in het concept, van het onderling ruilen van planten. Mark heeft zelf planten in zijn appartement en zou graag meer variatie willen.
 
 <br>
@@ -46,6 +50,8 @@ Mark is een 30 jaar oude professor, die in de buurt van de Openbare Bibliotheek 
 Maria <br>
 65 Jaar oud <br>
 Gepensioneerd <br>
+
+###### Biografie.
 
 Maria is een 65 jaar oude gepensioneerde vrouw, die haar vrije tijd graag opvult in haar achtertuin. Ze beschikt over een grote achtertuin en is altijd op zoek naar nieuwe planten om toe te voegen aan haar arsenaal. Ze heeft gehoord over de "Plant Swap" "Stekjeskast" en is nieuwsgierig naar de mogelijkheden. Het idee om haar planten te delen met buurtbewoners spreekt haar aan, evenals het "sociale aspect" ervan.
 
