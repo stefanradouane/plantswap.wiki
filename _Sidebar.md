@@ -15,9 +15,9 @@
 
 ## Probleemanalyse
 
-[Probleemstelling]() <br>
+[Probleemstelling](https://github.com/stefanradouane/plantswap/wiki/Probleemstelling) <br>
 
-[Gebruikersbehoeften]() <br>
+[Gebruikersbehoeften](https://github.com/stefanradouane/plantswap/wiki/Gebruikersbehoeften) <br>
 
 [Doelgroep]() <br>
 
