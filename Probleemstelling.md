@@ -3,10 +3,13 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 <br>
 
-###### Secundaire Titel
-### Primaire Titel
-Als buurtbewoner van Amsterdam, heb ik moeite bij het toevoegen van relevante informatie tijdens het aanmelden van mijn plant. 
+###### Secundaire Titel.
+### Primaire Titel.
+Als buurtbewoner van Amsterdam heb ik moeite met het toevoegen van relevante informatie over mijn plant tijdens het aanmelden ervan.
 
 <br>
+<br>
 
-Hoe kunnen we ...
+###### Secundaire Titel.
+### Primaire Titel.
+Hoe kunnen wij een "Plant identificeer" functionaliteit implementeren in de huidige "Plant Swap" applicatie, die de gebruiker in staat stelt om eenvoudig relevante informatie over de plant toe te voegen tijdens het aanmelden hiervan. 
