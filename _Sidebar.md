@@ -10,8 +10,6 @@
 
 [Plan Van Aanpak](https://github.com/stefanradouane/plantswap/wiki/Plan-Van-Aanpak) <br>
 
-<br>
-
 ## Probleemanalyse
 
 [Probleemstelling](https://github.com/stefanradouane/plantswap/wiki/Probleemstelling) <br>
