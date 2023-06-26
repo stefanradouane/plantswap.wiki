@@ -21,8 +21,6 @@
 
 [Relatie Met Briefing]() <br>
 
-<br>
-
 ## Ontwerpdoelen
 
 [Doelstelling]() <br>
@@ -30,8 +28,6 @@
 [Verwachtingen]() <br>
 
 [Relatie Met Briefing]() <br>
-
-<br>
 
 ## Ontwerpconcepten
 
@@ -41,8 +37,6 @@
 
 [Relatie Met Briefing]() <br>
 
-<br>
-
 ## Ontwerpbeslissingen
 
 [Belangrijkste Beslissingen En Keuzes]() <br>
@@ -51,8 +45,6 @@
 
 [Referentie Briefing]() <br>
 
-<br>
-
 ## Evaluatie en Feedback
 
 [Debriefing En Discussiepunten]() <br>
@@ -60,8 +52,6 @@
 [Verwerking Van Feedback]() <br>
 
 [Aanpassingen En Iteraties]() <br>
-
-<br>
 
 ## Conclusie 
 
