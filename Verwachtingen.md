@@ -1,11 +1,50 @@
 ### Verwachtingen.
-"Verwachtingen".
+Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Verwachtingen".
 
 <br>
 
-###### Secundaire titel.
-### Primaire Titel.
+###### Primaire doel.
+### Verwachtingen van de opdrachtgever.
 ...
+
+<br>
+
+###### Verwachting 1 vanuit de opdrachtgever. 
+Als derde jaar studenten van de opleiding Communication And Multimedia Design heeft Mariska van Buurtcampus Oost, hoge verwachtingen van ons.
+
+<br>
+<br>
+
+###### Secundair doel.
+### Verwachtingen betreffende prestaties.
+...
+
+<br>
+
+###### Prestatieverwachting 1.
+Binnen de vijf weken die wij hebben verwachten wij een schaalbaar prototype op te leveren voor de "plant identificeer functionaliteit" die de gebruiker in staat stelt om op een mobiel apparaat een plant aan te melden en om te ruilen voor een plant uit de collectie van de "stekjeskast". 
+
+<br>
+
+###### Prestatieverwachting 2.
+Binnen de vijf weken die wij hebben verwachten wij een  prototype op te leveren voor de "plant identificeer functionaliteit" die het aantal bezoekers die een een plant aanmelden zal doen verhogen.
+
+<br>
+
+###### Prestatieverwachting 3.
+Binnen de vijf weken die wij hebben verwachten wij een prototype op te leveren voor de "plant identificeer functionaliteit" die voldoet aan de "Web Content Accessibility Guidelines"
+
+<br>
+<br>
+
+###### Secundair doel.
+### Verwachtingen betreffende Feedback.
+...
+
+<br>
+
+###### Prestatieverwachting 1.
+Mariska van Buurtcampus Oost verwacht dat er aan het einde van iedere week in de periode van vijf weken, een iteratie wordt gepresenteerd, waar zij feedback op kan geven om zo de kans van een geslaagd eindresultaat te vergroten.
 
 <br>
 <br>
