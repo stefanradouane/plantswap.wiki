@@ -17,9 +17,8 @@
 
 [Probleemstelling](https://github.com/stefanradouane/plantswap/wiki/Probleemstelling) <br>
 
+[Gebruikers]() <br>
 [Gebruikersbehoeften](https://github.com/stefanradouane/plantswap/wiki/Gebruikersbehoeften) <br>
-
-[Doelgroep]() <br>
 
 [Relatie Met Briefing]() <br>
 
