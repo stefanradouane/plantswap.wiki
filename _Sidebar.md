@@ -17,7 +17,7 @@
 [Gebruikers](https://github.com/stefanradouane/plantswap/wiki/Gebruikers) <br>
 [Gebruikersbehoeften](https://github.com/stefanradouane/plantswap/wiki/Gebruikersbehoeften) <br>
 
-[Relatie Met Briefing]() <br>
+[Relatie Met Briefing](https://github.com/stefanradouane/plantswap/wiki/Probleemanalyse,-relatie-met-briefing) <br>
 
 ## Ontwerpdoelen
 
