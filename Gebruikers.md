@@ -10,7 +10,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 <br>
 
-####### Secundaire Titel.
+###### Secundaire Titel.
 ### Primaire Titel.
 
 Lisa
