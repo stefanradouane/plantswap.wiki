@@ -20,7 +20,8 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 
 ###### Onderbouwing.
-...
+Na het aanmelden van een plant, wordt deze getoond onder de kop "onze collectie" wat een overzicht vormt van alle aangemelde planten. In het overzicht zelf, wordt informatie zoals de "gewone naam", de Latijnse naam en hoe moeilijk de plant te verzorgen is weergegeven. Door op de "lees meer" knop te drukken in dit overzicht wordt de gebruiker doorverwezen naar een pagina waar gedetaillerde informatie over deze plant te zien is, zoals hoe je deze het beste kan verzorgen en wat dit verreist. 
+
 
 
 <br>
@@ -36,7 +37,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 
 ###### Onderbouwing.
-...
+Onder de kop "onze collectie" is een overzicht van alle aangemelde planten te bekijken. Door op de "lees meer" knop te drukken bij een plant wordt de gebruiker doorverwezen naar een pagina waar gedetaillerde informatie over deze plant te zien is. Hier staat door de "administrator" betrouwbare informatie beschreven over wat deze plant zo bijzonder maakt en hoe deze bijvoorbeeld zou kunnen bijdragen aan een gezondere leefomgeving.
 
 
 <br>
@@ -52,7 +53,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 
 ###### Onderbouwing.
-...
+Tijdens het aanmelden van een plant, geven wij gebruikers zoveel mogelijk regie over de informatie die wordt meegegeven over de plant, bij een aantal velden in het formulier geven wij hen de mogelijkheid om een aanvullend veld in te vullen, wat hen de ruimte geeft om een "verborgen schat" van een tip mee te geven aan andere gebruikers.
 
 
 <br>
@@ -68,7 +69,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 
 ###### Onderbouwing.
-...
+Het proces voor het aanmelden en ruilen van een plant is uitgebreid, waardoor het meer tijd kost om dit in te vullen. Met onze expertise, hebben wij de interacties in dit proces zo intuitief mogelijk gemaakt, door de gebruiker te motiveren en op de hoogte te houden. Zo wordt er vanaf het begin aangegeven hoeveel stappen er zijn, en bij welke stap de gebruiker zich momenteel bevindt. En hebben wij de ervaring van het ruilen verbeterd, door afhankelijk van de gebruiker zijn keuze, mee te geven welke plant is aangemeld en geruild zal worden voor de gekozen plant uit onze collectie.
 
 
 <br>
