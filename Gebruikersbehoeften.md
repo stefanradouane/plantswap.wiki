@@ -5,6 +5,8 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 ###### Vanuit de buurt.
 
+<br>
+
 ###### Secundaire Titel.
 ### Primaire Titel.
 Buurtbewoners hebben behoefte aan eenvoudig te begrijpen en toegankelijke informatie over het verzorgen van verschillende planten. Om zo beter te begrijpen hoe ze planten moeten verzorgen en zo het aantal planten die doodgaan te verminderen.
@@ -21,6 +23,8 @@ Buurtbewoners hebben behoefte aan informatie over welke planten bijdragen aan ee
 
 ###### Vanuit de Buurtcampus Oost.
 
+<br>
+
 ###### Secundaire Titel.
 ### Primaire Titel.
 Buurtbewoners voelen zich verbonden met andere bewoners uit de buurt, waar het ruilen van planten aan bijdraagt. Er is behoefte aan een omgeving die hen in staat stelt om met elkaar in contact te komen, ervaring te delen en mogelijk nieuwe relaties te sluiten binnen de lokale gemeenschap.
@@ -29,6 +33,8 @@ Buurtbewoners voelen zich verbonden met andere bewoners uit de buurt, waar het r
 <br>
 
 ###### Vanuit ons als ontwikkelaars.
+
+<br>
 
 ###### Secundaire Titel.
 ### Primaire Titel.
