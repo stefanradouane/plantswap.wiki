@@ -25,7 +25,7 @@
 
 [Verwachtingen](https://github.com/stefanradouane/plantswap/wiki/Verwachtingen) <br>
 
-[Relatie Met Briefing](https://github.com/stefanradouane/plantswap/wiki/Ontwerpdoelen,-relatie-met-briefing) <br>
+[Relatie Met Briefing](https://github.com/stefanradouane/plantswap/wiki/Ontwerpdoelen,-Relatie-Met-de-Briefing) <br>
 
 ## Ontwerpconcepten
 
