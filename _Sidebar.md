@@ -6,7 +6,6 @@
 [Achtergrondinformatie](https://github.com/stefanradouane/plantswap/wiki/Achtergrondinformatie) <br>
 
 [Briefing](https://github.com/stefanradouane/plantswap/wiki/Briefing) <br>
-
 [Debriefing](https://github.com/stefanradouane/plantswap/wiki/Debriefing) <br>
 
 [Plan Van Aanpak](https://github.com/stefanradouane/plantswap/wiki/Plan-Van-Aanpak) <br>
