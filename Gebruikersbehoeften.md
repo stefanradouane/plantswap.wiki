@@ -3,7 +3,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 <br>
 
-NOTE: VANUIT BUURTBEWONERS ZELF.
+###### Vanuit de buurt.
 
 ###### Secundaire Titel.
 ### Primaire Titel.
@@ -19,7 +19,7 @@ Buurtbewoners hebben behoefte aan informatie over welke planten bijdragen aan ee
 <br>
 <br>
 
-NOTE: BUURTCAMPUS OOST.
+###### Vanuit de Buurtcampus Oost.
 
 ###### Secundaire Titel.
 ### Primaire Titel.
@@ -28,7 +28,7 @@ Buurtbewoners voelen zich verbonden met andere bewoners uit de buurt, waar het r
 <br>
 <br>
 
-VANUIT ONS: 
+###### Vanuit ons als ontwikkelaars.
 
 ###### Secundaire Titel.
 ### Primaire Titel.
