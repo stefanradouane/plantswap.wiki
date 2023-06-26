@@ -9,7 +9,7 @@
 
 [Debriefing](https://github.com/stefanradouane/plantswap/wiki/Debriefing) <br>
 
-[Plan Van Aanpak]() <br>
+[Plan Van Aanpak](https://github.com/stefanradouane/plantswap/wiki/Plan-Van-Aanpak) <br>
 
 <br>
 
