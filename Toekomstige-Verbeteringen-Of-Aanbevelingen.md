@@ -22,7 +22,7 @@ Maak voor de "Plant Swap" applicatie gebruik van de letter gebruikte letter "GT 
 ### Toekomstige verbeteringen gericht op de techniek.
 
 ###### Toekomstige verbetering 1.
-...
+Het huidige ontwerp is voornamelijk ontworpen voor mobiele apparaten, en "responsive" zodat de functionaliteit in takt blijft. Een toekomstige verbetering zou zijn om de componenten binnen het ontwerp schaalbaar te maken, zodat deze geoptimaliseerd zijn voor de verschillende schermgroottes. 
 
 <br>
 <br>
