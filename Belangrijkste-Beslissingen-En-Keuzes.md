@@ -10,6 +10,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 <br>
 
+// klad
 
 // Het implementeren van een nieuwe letter. <br>
 // Het Implementeren van nieuwe stijlelementen. <br>
