@@ -29,7 +29,7 @@
 
 ## Ontwerpconcepten
 
-[Ontwerpideeën]() <br>
+[Ontwerpideeën](https://github.com/stefanradouane/plantswap/wiki/Ontwerpidee%C3%ABn) <br>
 
 [Presentatie Concepten]() <br>
 
