@@ -55,5 +55,5 @@
 
 [Samenvatting Belangrijke Punten En Inzichten]() <br>
 
-[Toekomstige Verbeteringen Of Aanbevelingen]() <br>
+[Toekomstige Verbeteringen Of Aanbevelingen](https://github.com/stefanradouane/plantswap/wiki/Toekomstige-Verbeteringen-Of-Aanbevelingen) <br>
 
