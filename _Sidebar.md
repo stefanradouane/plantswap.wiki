@@ -37,7 +37,7 @@
 
 ## Ontwerpbeslissingen
 
-[Belangrijkste Beslissingen En Keuzes]() <br>
+[Belangrijkste Beslissingen En Keuzes](https://github.com/stefanradouane/plantswap/wiki/Belangrijkste-Beslissingen-En-Keuzes) <br>
 
 [Onderbouwing Beslissingen]() <br>
 
