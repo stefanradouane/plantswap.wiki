@@ -41,7 +41,7 @@
 
 [Belangrijkste Beslissingen En Keuzes](https://github.com/stefanradouane/plantswap/wiki/Belangrijkste-Beslissingen-En-Keuzes) <br>
 
-[Onderbouwing Beslissingen]() <br>
+[Onderbouwing Beslissingen](https://github.com/stefanradouane/plantswap/wiki/Onderbouwing-Beslissingen) <br>
 
 [Referentie Briefing]() <br>
 
