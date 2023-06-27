@@ -38,7 +38,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 ### Het opdelen van het gehele ruilproces.
 ...
 
-####### Secundaire Titel.
+###### Secundaire Titel.
 ### Het toevoegen van een "Gegevens controleren" scherm aan het einde van de flow.
 ...
 
@@ -46,7 +46,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 <br>
 
-####### Secundiare Titel.
+###### Secundiare Titel.
 ### Het speelse terug laten keren in het formulier. 
 ...
 
