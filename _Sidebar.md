@@ -31,7 +31,7 @@
 
 [Ontwerpideeën](https://github.com/stefanradouane/plantswap/wiki/Ontwerpidee%C3%ABn) <br>
 
-[Presentatie Concepten]() <br>
+[Presentatie Concepten](https://github.com/stefanradouane/plantswap/wiki/Presentatie-Concepten) <br>
 
 [Relatie Met Briefing]() <br>
 
