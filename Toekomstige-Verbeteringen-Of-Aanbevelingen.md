@@ -7,15 +7,14 @@
 ### Toekomstige verbeteringen gericht op het ontwerp.
 
 ###### Toekomstige verbetering 1.
-...
-
+Een toekomstige verbetering, waarvan wij denken dat deze van waarde is voor Buurtcampus Oost, zou het moderniseren van de huidige huisstijl zijn. De huidige huisstijl, straalt speelsheid met zich uit, maar maakt de huidige uitwerking ervan het ingewikkeld om mee te werken. De speelse typografie komt bijvoorbeeld ten koste van de leesbaarheid. 
 <br>
 <br>
 
 ### Aanbevelingen gericht op het ontwerp.
 
 ###### Aanbeveling 1.
-...
+Maak voor de "Plant Swap" applicatie gebruik van de letter gebruikte letter "GT Flexa", het is een stevig font, ideaal voor koppen. De rondingen en verfijning voegen een speelse tint toe aan de letterfamilie. En sluit naar onze mening goed aan op de "Plant Swap" applicatie. 
 
 <br>
 <br>
