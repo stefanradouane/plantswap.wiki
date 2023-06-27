@@ -3,20 +3,56 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 <br>
 
-###### Primaire doel.
-### Verwachtingen van de opdrachtgever.
+###### Secundaire Titel.
+### Inleiding
 ...
 
 <br>
 <br>
 
-// klad
+###### Secundaire Titel.
+### De introductie van een nieuwe letterfamilie.
+...
 
-// Het implementeren van een nieuwe letter. <br>
-// Het Implementeren van nieuwe stijlelementen. <br>
-// Het toepassen van kleur, tegen de richtlijnen van de huisstijlgids in. <br>
+![...](https://placehold.co/1920x1080)
 
-// Het opdelen van het gehele ruilproces. <br>
-// Het toevoegen van een "Gegevens controleren" scherm aan het einde van de flow. <br>
+<br>
 
-// Het speelse terug laten keren in het formulier. <br>
+###### Secundaire Titel.
+### De introductie van vernieuwde stijlelementen.
+...
+
+![...](https://placehold.co/1920x1080)
+
+<br>
+
+###### Secundaire Titel.
+### Het toepassen van kleur, tegen de richtlijnen van de huisstijlgids in.
+...
+
+![...](https://placehold.co/1920x1080)
+
+<br>
+
+###### Secundaire Titel.
+### Het opdelen van het gehele ruilproces.
+...
+
+####### Secundaire Titel.
+### Het toevoegen van een "Gegevens controleren" scherm aan het einde van de flow.
+...
+
+![...](https://placehold.co/1920x1080)
+
+<br>
+
+####### Secundiare Titel.
+### Het speelse terug laten keren in het formulier. 
+...
+
+![...](https://placehold.co/1920x1080)
+
+<br>
+<br>
+
+
