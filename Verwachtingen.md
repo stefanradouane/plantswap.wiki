@@ -10,7 +10,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 
 ###### Verwachting 1 vanuit de opdrachtgever. 
-Als derde jaar studenten van de opleiding Communication And Multimedia Design heeft Mariska van Buurtcampus Oost, hoge verwachtingen van ons.
+Als derde jaar studenten van de opleiding Communication And Multimedia Design verwacht Mariska van Buurtcampus Oost, dat wij in staat zijn om na vijf weken een prototype op te leveren van de "plant identificeer" functionaliteit, waarvan de kwaliteit te vergelijken is met dat van "professionals" binnen dit vakgebied.
 
 <br>
 <br>
