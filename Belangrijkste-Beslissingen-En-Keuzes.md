@@ -11,11 +11,11 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 
 
-// Het implementeren van een nieuwe letter.
-// Het Implementeren van nieuwe stijlelementen.
-// Het toepassen van kleur, tegen de richtlijnen van de huisstijlgids in. 
+// Het implementeren van een nieuwe letter. <br>
+// Het Implementeren van nieuwe stijlelementen. <br>
+// Het toepassen van kleur, tegen de richtlijnen van de huisstijlgids in. <br>
 
-// Het opdelen van het gehele ruilproces.
-// Het toevoegen van een "Gegevens controleren" scherm aan het einde van de flow. 
+// Het opdelen van het gehele ruilproces. <br>
+// Het toevoegen van een "Gegevens controleren" scherm aan het einde van de flow. <br>
 
-// Het speelse terug laten keren in het formulier.
+// Het speelse terug laten keren in het formulier. <br>
