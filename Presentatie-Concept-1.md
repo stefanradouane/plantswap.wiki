@@ -24,6 +24,7 @@ Er is een invoerveld opgemaakt wat bedoelt is voor het 'uploaden' van bestanden 
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het bekijken van de resultaten na het identificeren van een plant. 
 
 Het leek ons verstandig om na het identificeren van de plant de gebruiker nogsteeds alle regie te geven. Zo geeft de plant identificeer functionaliteit enkel een indicatie over welke plant het meest aansluit op jouw afbeeldingen. Technologie kan ingezet worden als een hulpmiddel en zou niet alle keuzes voor ons moeten maken. 
+
 <br>
 
 ![...](https://placehold.co/1920x1080)
@@ -35,6 +36,7 @@ Het leek ons verstandig om na het identificeren van de plant de gebruiker nogste
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het aanmelden van een plant. 
 
 We hebben het huidige formulier uit de "Plant Swap" applictatie als leidraad genomen, en hebben een aantal van deze velden vormgegeven, zodat ze beter aansluiten op de vraag die beantwoord moet worden. Dit is een eerste stap naar een formulier voor het aanmelden van een plant, waarbij we de gebruiker op weg helpen met het beantwoorden van de vragen door opties mee te geven, of door de manier van beantwoorden aan te sturen.
+
 <br>
 
 ![...](https://placehold.co/1920x1080)
@@ -58,6 +60,7 @@ In de huidige "Plant Swap" applicatie geeft de gebruiker van de start welke plan
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het opgeven van jouw persoonlijke gegevens. 
 
 Wederom hebben we het huidige formulier van de "Plant Swap" applicatie als leidraad aangehouden, en vonden wij dit een goede stap om mee af te sluiten, we hebben dit scherm zo vormgegeven dat het aansluit op de andere schermen. 
+
 <br>
 
 ![...](https://placehold.co/1920x1080)
