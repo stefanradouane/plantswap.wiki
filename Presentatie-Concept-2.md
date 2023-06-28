@@ -5,8 +5,6 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 ![...](https://placehold.co/1920x1080)
 
-<br>
-
 ###### Concept scherm 1.
 ### Efficiënt planten identificeren.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het identificeren van een plant aan de hand van afbeeldingen. 
