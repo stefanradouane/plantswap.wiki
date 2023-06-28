@@ -9,6 +9,8 @@ Het ontwerp benadrukt de gebruikersregie, biedt overzichten en maakt gebruik van
 ### De eerste stap naar verbetering van het ruilproces.
 De huidige flow van de "Plant Swap" applicatie, fungeerde als leidraad vanuit deze "flow" hebben wij gekeken naar wat een ideaal moment zou zijn om de "plant identificeer" functionaliteit toe te voegen. In plaats van deze functionaliteit halverwege het proces te introduceren. Het identificeren van jouw plant aan de hand van afbeeldingen is de stap waar je mee begint in het proces. Vanuit daar zijn schermen ontworpen die nodig zijn om het "ruilproces" te kunnen starten en af te kunnen ronden. 
 
+<br>
+
 ![...](https://placehold.co/1920x1080)
 
 <br>
@@ -19,6 +21,8 @@ Vanaf de start vinden wij het belangrijk dat ondanks dat er een "plant identific
 
 Vanuit dit scherm kan de gebruiker alsnog zelf de keuze maken, welke plant er aangemeld moet worden. 
 
+<br>
+
 ![...](https://placehold.co/1920x1080)
 
 <br>
@@ -26,6 +30,8 @@ Vanuit dit scherm kan de gebruiker alsnog zelf de keuze maken, welke plant er aa
 ###### Ontwerpidee 3.
 ### Het invullen van een formulier met verzorgingsinformatie na het identificeren van de plant.
 Vanuit daar leek het ons de beste keuze om daarna een formulier in te vullen met aanvullende informatie over deze plant, aangezien de "plant identificeer" functionaliteit, enkel bedoelt is voor het identificeren van de plant en helaas niet over de informatie over de verzorging van de plant beschikt. 
+
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
@@ -43,6 +49,8 @@ Nadat de gebruiker dit formulier heeft ingevuld, navigeert de gebruiker naar het
 ### Invullen van persoonlijke gegevens en het plannen van een ruilafspraak.
 Na het selecteren van de plant, waarmee de gebruiker wil ruilen wordt deze doorgestuurd naar het formulier waar de persoonlijke gegevens in moeten worden gevuld, evenals het aangeven dat de datum en het tijdstip waarop de gebruiker de plant op locatie van de Openbare Bibliotheek Amsterdam komt omruilen. 
 
+<br>
+
 ![...](https://placehold.co/1920x1080)
 
 <br>
@@ -50,6 +58,8 @@ Na het selecteren van de plant, waarmee de gebruiker wil ruilen wordt deze doorg
 ###### Ontwerpidee 6.
 ### Van aanmelding tot gedetailleerde weergave.
 Na het afronden hiervan, is de gebruiker zijn plant aangemeld en krijgt deze een plek in het overzicht, en een doorverwijzing naar een eigen detailpagina. Aangezien iedere plant, uniek is door haar vorm en kleur, is dat iets wat wij wilde doorgeven in de detailpagina van een plant. Zo zal de achtergrondkleur van de "header" worden bepaald aan de hand van de meest prominente kleur van de plant. 
+
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
