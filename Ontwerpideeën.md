@@ -1,13 +1,8 @@
-Ontwerpideeën
-Inzicht te krijgen in de ontwerpideeën voor het herontwerp van het ruilproces in de "Plant Swap" applicatie, waarbij de gebruiker begint met het identificeren van een plant aan de hand van afbeeldingen en vervolgens door verschillende schermen navigeert om de plant aan te melden, het ruilen te voltooien en persoonlijke gegevens in te vullen. Het ontwerp benadrukt de gebruikersregie, biedt overzichten en maakt gebruik van unieke elementen zoals kleuraccenten op de detailpagina van elke plant.
+### Ontwerpideeën
+Inzicht te krijgen in de ontwerpideeën voor het herontwerp van het ruilproces in de "Plant Swap" applicatie, waarbij de gebruiker begint met het identificeren van een plant aan de hand van afbeeldingen en vervolgens door verschillende schermen navigeert om de plant aan te melden, het ruilen te voltooien en persoonlijke gegevens in te vullen. 
 
-<br>
+Het ontwerp benadrukt de gebruikersregie, biedt overzichten en maakt gebruik van unieke elementen zoals kleuraccenten op de detailpagina van elke plant.
 
-###### Secundaire Titel.
-### Primaire Titel.
-...
-
-<br>
 <br>
 
 ###### Secundaire Titel.
