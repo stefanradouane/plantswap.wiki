@@ -3,9 +3,20 @@ Een gedetailleerde evaluatie en samenvatting te vinden van het project. Dit omva
 
 <br>
 
-###### Secundaire Titel.
-### Primaire Titel.
-...
+###### Voorwoord.
+### Wat wij uit het kennismakingsgesprek hebben gehaald.
+Uit de briefing is gebleken dat er een vraag is naar een Plant Identifier
+functionaliteit. Deze functionaliteit stelt gebruikers in staat om eenvoudig
+relevante informatie over planten te verkrijgen door simpelweg een
+afbeelding te uploaden.
+
+Dit zal niet alleen het proces van het identificeren van planten
+vereenvoudigen, maar ook het aanmelden van stekjes voor Plant Swap
+efficiënter maken. In deze debriefing presenteren we de scope en de globale
+planning van dit voorstel.
+
+Ons doel is om de gebruikerservaring te verbeteren en tegelijkertijd het
+Plant Swap proces gebruiksvriendelijker en effectiever te maken.
 
 <br>
 <br>
