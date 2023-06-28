@@ -3,7 +3,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Header.jpg?raw=true)
 
 ###### Concept scherm 1.
 ### Efficiënt planten identificeren.
