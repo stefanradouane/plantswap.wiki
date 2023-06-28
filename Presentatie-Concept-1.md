@@ -1,13 +1,8 @@
-### Probleemstelling.
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Probleemstelling".
+### Presentatie concept 1.
+Een overzicht van de schermen die betrekking hebben op efficiënte plantidentificatie aan de hand van afbeeldingen, het bekijken van plantresultaten, een gebruiksvriendelijk aanmeldproces voor planten, een soepele plantenuitwisseling en het invullen van persoonlijke gegevens. 
 
-<br>
+Deze schermen worden gepresenteerd met een focus op gebruikersregie, gebruiksvriendelijkheid en consistentie in vormgeving.
 
-###### Secundaire Titel.
-### Presentatie Concept 1
-...
-
-<br>
 <br>
 
 ###### Scherm 1.
