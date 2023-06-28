@@ -1,18 +1,29 @@
-### Debriefing
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Debriefing".
+### Debriefing en discussiepunten
+Een gedetailleerde evaluatie en samenvatting te vinden van het project. Dit omvat een beschrijving van Buurtcampus Oost als opdrachtgever en de doelen van het project om de Plant Identificeer functionaliteit te ontwikkelen en implementeren.
 
 <br>
 
-###### Secundaire Titel.
-### Primaire Titel.
-...
+###### Voorwoord.
+### Wat wij uit het kennismakingsgesprek hebben gehaald.
+Uit de briefing is gebleken dat er een vraag is naar een Plant Identifier
+functionaliteit. Deze functionaliteit stelt gebruikers in staat om eenvoudig
+relevante informatie over planten te verkrijgen door simpelweg een
+afbeelding te uploaden.
+
+Dit zal niet alleen het proces van het identificeren van planten
+vereenvoudigen, maar ook het aanmelden van stekjes voor Plant Swap
+efficiënter maken. In deze debriefing presenteren we de scope en de globale
+planning van dit voorstel.
+
+Ons doel is om de gebruikerservaring te verbeteren en tegelijkertijd het
+Plant Swap proces gebruiksvriendelijker en effectiever te maken.
 
 <br>
 <br>
 
 
-###### Secundaire Titel.
-### Primaire Titel.
+###### Achtergrond.
+### Samenwerken aan een Duurzame en Levendige Buurt.
 Buurtcampus Oost is een dynamische plek in Amsterdam waar kennisdeling en co- creatie centraal staan. Deze campus bundelt projecten van organisaties zoals de Openbare Bibliotheek Amsterdam en de Hogeschool van Amsterdam, met als doel de buurt duurzamer, gezonder en inclusiever te maken.
 
 Belangrijke uitdagingen voor de buurtcampus zijn het bevorderen van duurzaamheid, vitaliteit en samenwerking in de wijk. Studenten, buurtbewoners en organisaties werken samen om deze doelen te bereiken en de klimaatambities van Amsterdam te realiseren. Het team van Buurtcampus Oost verbindt studenten en lokale organisaties  om zo gezamenlijk oplossingen te bedenken voor actuele vraagstukken. 
@@ -23,7 +34,7 @@ De Buurtcampus maakt kennis toegankelijk voor iedereen, stimuleert levenslang le
 <br>
 
 
-###### Secundaire Titel.
+###### Opdrachtomschrijving.
 ### Primaire Titel.
 Buurtcampus Oost wil een Plant Identifier functionaliteit ontwikkelen en implementeren voor de binnenkort te lanceren Plant Swap website. 
 Deze functionaliteit stelt gebruikers in staat om aan de hand van een foto van een stekje of een plant meer informatie te vinden, zodat ze relevante gegevens kunnen toevoegen bij het uploaden van het stekje.
@@ -31,17 +42,18 @@ Deze functionaliteit stelt gebruikers in staat om aan de hand van een foto van e
 <br>
 <br>
 
-###### Secundaire Titel.
-### Primaire Titel.
+###### Aanleiding.
+### Plantkennis binnen handbereik. Ontdekken en delen.
 De Plant Identifier functionaliteit geeft gebruikers de mogelijkheid om direct gedetailleerde informatie over een plant te verkrijgen door simpelweg een foto van een stekje of plant te uploaden. 
+
 Hierdoor wordt het proces van het uploaden van een stekje vereenvoudigd en geoptimaliseerd, omdat relevante informatie gemakkelijk kan worden gevonden en bijgevoegd tijdens het uploaden van een stekje.
 
 <br>
 <br>
 
 
-###### Secundaire Titel.
-### Primaire Titel.
+###### Doelstelling.
+### Planten delen en duurzaamheid vergroten.
 Het doel van de Plant Identifier is om de gebruikerservaring van Plant Swap te verrijken en duurzaamheid te bevorderen. 
 Dit streeft Buurtcampus Oost na door buurtbewoners te voorzien van essentiële informatie over het stekken en verzorgen van diverse kamerplanten, waardoor onnodige verspilling van planten wordt verminderd.
 
@@ -49,8 +61,8 @@ Dit streeft Buurtcampus Oost na door buurtbewoners te voorzien van essentiële i
 <br>
 
 
-###### Secundaire Titel.
-### Primaire Titel.
+###### Oplevering.
+### Een naadloze plantenregistratie. Efficiënte aanmelding en identificatie.
 We leveren een digitale functionaliteit op die gebruikers in staat stelt om tijdens het aanmelden van een stekje afbeeldingen van de plant te uploaden. Met behulp van deze afbeeldingen wordt de plant geïdentificeerd en ontvangen gebruikers relevante informatie. 
 
 Dit stelt hen in staat om te beoordelen of het stekje interessant genoeg is om een stekje van te kweken. Daarnaast zorgen we ervoor dat het aanmeldproces vereenvoudigd wordt, zodat gebruikers gemakkelijk en efficiënt de relevante informatie kunnen toevoegen.
@@ -61,8 +73,8 @@ Hierbij kunnen we nieuwe stijlelementen introduceren die de herkenbaarheid van B
 <br>
 <br>
 
-###### Secundaire Titel.
-### Randvoorwaarden.
+###### Randvoorwaarden.
+### Afspraken, voor een succésvolle samenwerking.
 Bij dit project horen de volgende randvoorwaarden.
 <br>
 
@@ -95,8 +107,8 @@ Feedbackrondes : 5. <br>
 <br>
 <br>
 
-###### Secundaire Titel.
-### Primaire Titel.
+###### Gebruikers.
+### Verbondenheid, tussen jong en oud door het ruilen van planten.
 De eindgebruikers van Plant Swap zijn buurtbewoners, met de nadruk op mensen van 30 jaar en ouder. Deze gebruikersgroep toont interesse in het ruilen van gestekte miniplantjes en het opbouwen van verbindingen binnen hun lokale gemeenschap. 
 
 Deze buurtbewoners zijn zich waarschijnlijk bewust van de ecologische impact van hun consumptiegedrag en streven ernaar om duurzame keuzes te maken. 
@@ -105,8 +117,12 @@ Ze zijn geïnteresseerd in het verminderen van afval, het hergebruiken van mater
 <br>
 <br>
 
-###### Secundaire Titel.
-### Primaire Titel.
+###### Relatie met eerdere projecten.
+### Plant Identifier, als verrijking van Plant Swap.
 De Plant Swap Identifier is een webapplicatie die onderdeel uitmaakt van Buurtcampus Oost. Buurtcampus Oost hanteert een eigen huisstijl die consistent is voor alle stadsdelen en aansluit bij het overkoepelende thema "Duurzaamheid". Dit omvat een specifiek kleurenschema en lettertype.
 
-Buurtcampus Oost is een samenwerkingsverband tussen de HvA en de OBA. Het Plant Swap- initiatief bij Buurtcampus Oost vormt het begin van een groter geheel, waarbij het bij succesvol verloop de intentie heeft om uit te breiden naar andere stadsdelen.
+Buurtcampus Oost is een samenwerkingsverband tussen de Hogeschool van Amsterdam en de Openbare Bibliotheek Amsterdam. Het Plant Swap- initiatief bij Buurtcampus Oost vormt het begin van een groter geheel, waarbij het bij succesvol verloop de intentie heeft om uit te breiden naar andere stadsdelen.
+
+<br>
+<br>
+
