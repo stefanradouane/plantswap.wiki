@@ -1,8 +1,10 @@
 ### Gebruikersbehoeften
 Om inzicht te krijgen in de verschillende behoeften van buurtbewoners, zoals het creëren van een gezonde leefomgeving.
+
+<br>
 <br>
 
-###### Vanuit de buurt.
+##### Gebruikersbehoeften vanuit de buurt.
 
 <br>
 
@@ -20,7 +22,7 @@ Buurtbewoners hebben behoefte aan informatie over welke planten bijdragen aan ee
 <br>
 <br>
 
-###### Vanuit de Buurtcampus Oost.
+##### Gebruikersbehoeften vanuit de Buurtcampus Oost.
 
 <br>
 
@@ -31,7 +33,7 @@ Buurtbewoners voelen zich verbonden met andere bewoners uit de buurt, waar het r
 <br>
 <br>
 
-###### Vanuit ons als ontwikkelaars.
+###### Gebruikersbehoeften vanuit ons als ontwikkelaars.
 
 <br>
 
