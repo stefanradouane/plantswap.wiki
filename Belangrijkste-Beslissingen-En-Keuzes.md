@@ -35,10 +35,6 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 
 ###### Secundaire Titel.
-### Het opdelen van het gehele ruilproces.
-...
-
-###### Secundaire Titel.
 ### Het toevoegen van een "Gegevens controleren" scherm aan het einde van de flow.
 ...
 
