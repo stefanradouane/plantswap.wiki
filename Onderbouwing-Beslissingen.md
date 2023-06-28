@@ -1,5 +1,5 @@
 ### Onderbouwing Beslissingen.
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Onderbouwing beslissingen".
+De onderbouwing en implementatie van verschillende verbeteringen en aanpassingen aan het ontwerp. Dit omvat onder andere de introductie van nieuwe letterfamilies, vernieuwde stijlelementen, kleurtoepassingen, opdeling van het ruilproces, toevoeging van een "Gegevens controleren" scherm en het behouden van speelsheid in het formulier.
 
 <br>
 
