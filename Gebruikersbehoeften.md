@@ -1,6 +1,5 @@
 ### Gebruikersbehoeften
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "gebruikersbehoeften".
-
+Om inzicht te krijgen in de verschillende behoeften van buurtbewoners, zoals het creëren van een gezonde leefomgeving.
 <br>
 
 ###### Vanuit de buurt.
