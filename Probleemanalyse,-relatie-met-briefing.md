@@ -10,8 +10,8 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 <br>
 
-###### Secundaire Titel
-### Primaire Titel.
+###### Gebruikersbehoefte 1.
+### Toegankelijke verzorgingstips voor mijn planten.
 
 <br>
 
@@ -27,8 +27,8 @@ Na het aanmelden van een plant, wordt deze getoond onder de kop "onze collectie"
 <br>
 <br>
 
-###### Secundaire Titel
-### Primaire Titel.
+###### Gebruikersbehoefte 2.
+Het creëren van een gezonde leefomgeving.
 
 <br>
 
@@ -43,8 +43,8 @@ Onder de kop "onze collectie" is een overzicht van alle aangemelde planten te be
 <br>
 <br>
 
-###### Secundaire Titel
-### Primaire Titel.
+###### Gebruikersbehoefte 3.
+In verbinding komen met andere buurtbewoners.
 
 <br>
 
@@ -59,8 +59,8 @@ Tijdens het aanmelden van een plant, geven wij gebruikers zoveel mogelijk regie 
 <br>
 <br>
 
-###### Secundaire Titel
-### Primaire Titel.
+###### Gebruikersbehoefte 4.
+### Eerlijke uitwisselingen in de buurt.
 
 <br>
 
