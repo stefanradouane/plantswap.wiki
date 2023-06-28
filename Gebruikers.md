@@ -13,7 +13,7 @@ Tijdens onze kennismaking hebben we gesproken over de eindgebruikers van Plant S
 ###### Eindgebruiker 1.
 ### Jongvolwassen.
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Persona%20-%201.jpg?raw=true)
 
 Lisa <br>
 20 jaar oud <br>
@@ -29,7 +29,7 @@ Lisa is een 22 jaar oude studente die afgelopen schooljaar is begonnen met haar 
 ###### Eindgebruiker 2.
 ### Volwassen.
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Persona%20-%202.jpg?raw=true)
 
 Mark <br>
 30 Jaar oud <br>
@@ -45,7 +45,7 @@ Mark is een 30 jaar oude professor, die in de buurt van de Openbare Bibliotheek 
 ###### Eindgebruiker 3.
 ### Senior.
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/stefanradouane/plantswap/assets/94312410/8a66fda0-527a-4e65-915a-2cff7aca5ce1)
 
 Maria <br>
 65 Jaar oud <br>
