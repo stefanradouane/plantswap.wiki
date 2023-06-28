@@ -5,12 +5,15 @@ Deze schermen worden gepresenteerd met een focus op gebruikersregie, gebruiksvri
 
 <br>
 
+![...](https://placehold.co/1920x1080)
+
 ###### Concept scherm 1.
 ### Efficiënt planten identificeren.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het identificeren van een plant aan de hand van afbeeldingen. 
 
 Er is een invoerveld opgemaakt wat bedoelt is voor het 'uploaden' van bestanden en daar vervolgens wat mee te doen. De gebruiker krijgt visueel te zien welke afbeelding er wordt geupload en hoe lang het duurt om de afbeeldingen te 'uploaden', en zodra er minimaal 1 afbeelding is geupload wordt de knop om naar de volgende stap te gaan actief.
 
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
@@ -21,6 +24,7 @@ Er is een invoerveld opgemaakt wat bedoelt is voor het 'uploaden' van bestanden 
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het bekijken van de resultaten na het identificeren van een plant. 
 
 Het leek ons verstandig om na het identificeren van de plant de gebruiker nogsteeds alle regie te geven. Zo geeft de plant identificeer functionaliteit enkel een indicatie over welke plant het meest aansluit op jouw afbeeldingen. Technologie kan ingezet worden als een hulpmiddel en zou niet alle keuzes voor ons moeten maken. 
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
@@ -31,6 +35,7 @@ Het leek ons verstandig om na het identificeren van de plant de gebruiker nogste
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het aanmelden van een plant. 
 
 We hebben het huidige formulier uit de "Plant Swap" applictatie als leidraad genomen, en hebben een aantal van deze velden vormgegeven, zodat ze beter aansluiten op de vraag die beantwoord moet worden. Dit is een eerste stap naar een formulier voor het aanmelden van een plant, waarbij we de gebruiker op weg helpen met het beantwoorden van de vragen door opties mee te geven, of door de manier van beantwoorden aan te sturen.
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
@@ -42,6 +47,7 @@ In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het sel
 
 In de huidige "Plant Swap" applicatie geeft de gebruiker van de start welke plant ze willen omruilen. We vonden het belangrijk om langer bij dit "hoogtepunt" in het proces stil te staan, dus visualiseren we hoe jouw aangemelde plant wordt geruild door een plant uit de collectie nadat je deze hebt geselecteerd. 
 
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
@@ -52,6 +58,7 @@ In de huidige "Plant Swap" applicatie geeft de gebruiker van de start welke plan
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het opgeven van jouw persoonlijke gegevens. 
 
 Wederom hebben we het huidige formulier van de "Plant Swap" applicatie als leidraad aangehouden, en vonden wij dit een goede stap om mee af te sluiten, we hebben dit scherm zo vormgegeven dat het aansluit op de andere schermen. 
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
