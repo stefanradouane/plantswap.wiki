@@ -5,7 +5,7 @@ Deze schermen worden gepresenteerd met een focus op gebruikersregie, gebruiksvri
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Header.jpg?raw=true)
 
 ###### Concept scherm 1.
 ### Efficiënt planten identificeren.
