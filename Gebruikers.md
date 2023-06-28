@@ -1,6 +1,5 @@
 ### Gebruikers.
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Gebruikers".
-
+Een kennismaking verwachten met diverse eindgebruikers van Plant Swap, zoals Lisa, Mark, en Maria.
 <br>
 
 ###### Gebruikers.
