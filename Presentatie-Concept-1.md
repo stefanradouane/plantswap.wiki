@@ -10,7 +10,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 <br>
 
-###### Secundaire Titel.
+###### Scherm 1.
 ### Efficiënt planten identificeren.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het identificeren van een plant aan de hand van afbeeldingen. 
 
@@ -21,7 +21,7 @@ Er is een invoerveld opgemaakt wat bedoelt is voor het 'uploaden' van bestanden 
 
 <br>
 
-###### Secundaire Titel.
+###### Scherm 2.
 ### Het bekijken van de plant resultaten.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het bekijken van de resultaten na het identificeren van een plant. 
 
@@ -31,7 +31,7 @@ Het leek ons verstandig om na het identificeren van de plant de gebruiker nogste
 
 <br>
 
-###### Secundaire Titel.
+###### Scherm 3.
 ### Een gebruiksvriendelijk en gestroomlijnd aanmeldproces.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het aanmelden van een plant. 
 
@@ -41,7 +41,7 @@ We hebben het huidige formulier uit de "Plant Swap" applictatie als leidraad gen
 
 <br>
 
-###### Secundaire Titel.
+###### Scherm 4.
 ### Een soepele plantenuitwisseling.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het selecteren van de plant die jij graag zou willen omruilen voor jouw eigen plant. 
 
@@ -52,7 +52,7 @@ In de huidige "Plant Swap" applicatie geeft de gebruiker van de start welke plan
 
 <br>
 
-###### Secundaire Titel.
+###### Scherm 5.
 ### Het invullen van jouw persoonlijke gegevens.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het opgeven van jouw persoonlijke gegevens. 
 
