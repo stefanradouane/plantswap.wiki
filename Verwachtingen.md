@@ -37,7 +37,7 @@ Binnen de vijf weken die wij hebben verwachten wij een prototype op te leveren v
 <br>
 <br>
 
-###### Secundair doel.
+###### Verwachting 3.
 ### Verwachtingen betreffende Feedback.
 Hieronder staan onze verwachtingen beschreven over het ontvangen van feedback.
 
