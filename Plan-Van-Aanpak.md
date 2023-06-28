@@ -1,10 +1,10 @@
 ### Plan Van Aanpak.
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Plan Van Aanpak".
+Een gedetailleerd overzicht van de aanleiding, doelstelling, opdrachtomschrijving, werkwijze en planning van het project.
 
 <br>
 
-###### Secundaire Titel.
-### Primaire Titel.
+###### Aanleiding.
+### Het verrijken van de groene verbinding.
 "Plant Swap" is de naam van de applicatie die is ontwikkeld voor de "stekjeskast". Deze applicatie biedt buurtbewoners de mogelijkheid om gestekte planten in een digitale omgeving te ruilen met planten van andere buurtbewoners.
 
 Het doel van de "stekjeskast" is om meer bezoekers naar de bibliotheek te trekken en tegelijkertijd buurtbewoners met elkaar te verbinden.
@@ -16,15 +16,15 @@ Voor de "Plant Swap" applicatie is Buurtcampus Oost op zoek naar een partij die 
 <br>
 <br>
 
-###### Secundaire Titel.
-### Primaire Titel.
+###### Doelstelling.
+### Streven naar het ontwikkelen van het ideale plantruil proces.
 Het doel is om Buurtcampus Oost, een digitaal prototype van de plant identificeer functionaliteit aan te leveren, die gedetailleerd vertoont hoe wij het ideale "plantruil" proces voor ons zien met de "Plant identificeer" functionaliteit geïmplementeerd in dit plantruil proces. 
 
 <br>
 <br>
 
-###### Secundaire Titel.
-### Primaire Titel.
+###### Opdrachtomschrijving.
+### Het ontwikkelen van de "Plant Identificeer" functionaliteit.
 Voor de "Plant Swap" applicatie, is Buurtcampus Oost op zoek naar een partij, die een "Plant identificeer" functionaliteit zou kunnen ontwikkelen, die het proces voor het aanmelden van een plant vereenvoudigt. Deze functionaliteit stelt gebruikers in staat om aan de hand van een afbeelding van een plant, bijpassende informatie toe te kunnen voegen bij het aanmelden van een plant.
 
 Vanuit de Minor Web Design And Development, hebben wij deze opdracht aangenomen, en gaan wij intotaal vijf weken aan de slag met het ontwerpen en ontwikkelen van de "Plant identificeer" functionaliteit voor in de "Plant Swap" applicatie. Iedere week presenteren wij onze voortgang aan de opdrachtgever, en in week 5 presenteren wij het eindresultaat. Op 30 juni 2023, overhandigen wij het ontwerp, het prototype en de Design Rationale aan de opdrachtgever en komt een succesvolle samenwerking ten einde.  
@@ -32,9 +32,9 @@ Vanuit de Minor Web Design And Development, hebben wij deze opdracht aangenomen,
 <br>
 <br>
 
-###### Secundaire Titel.
-### Werkwijze.
-Introducerende beschrijvende tekst.
+###### Werkwijze.
+### De opstelling voor deze wedstrijd.
+Met een zorgvuldige selectie van talent en expertise, stellen we ons winnende team samen om deze opdracht te overtreffen.
 
 <br>
 
@@ -83,9 +83,9 @@ Verantwoordelijkheden
 <br>
 <br>
 
-###### Secundaire Titel.
-### Planning
-Introducerende beschrijvende tekst.
+###### Planning.
+### Hoe deze wedstrijd zal verlopen.
+In deze sectie geven we een gedetailleerd overzicht van de planning voor dit project, inclusief belangrijke mijlpalen en deadlines.
 
 <br>
 
@@ -137,6 +137,10 @@ Week 5
    - Eindresultaat presenteren aan opdrachtgever.
  - Vrijdag
    - Einde project.
+
+<br>
+
+Bedankt voor het vertrouwen in ons team en de mogelijkheid om bij te dragen aan dit waardevolle project.
 
 <br>
 <br>
