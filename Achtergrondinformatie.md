@@ -12,7 +12,7 @@ Buurtcampus Oost brengt de kennis van, buurtbewoners en experts samen, en bundel
 <br>
 <br>
 
-###### Secundaire titel.
+###### Achtergrondinformatie.
 ### Groene Juwelen Delen en Verbinden in de Buurt.
 Waaronder het project "Plant Swap". "Plant Swap" is de naam van de applicatie die is ontwikkelt voor de "stekjeskast". Deze applicatie biedt buurtbewoners de mogelijkheid om gestekte planten in een digitale omgeving te ruilen met planten van andere bewoners uit de buurt. 
 
@@ -23,10 +23,10 @@ De applicatie heeft als doel om het proces, voor het ruilen van een plant te ver
 <br>
 <br>
 
-###### Secundaire titel.
+###### Achtergrondinformatie.
 ### Het vereenvoudigen van het proces voor een naadloze ruilervaring.
 Voor de "Plant Swap" applicatie, is Buurtcampus Oost op zoek naar een partij, die een "Plant identificeer" functionaliteit zou kunnen ontwikkelen, die het proces voor het aanmelden van een plant vereenvoudigt. Deze functionaliteit stelt gebruikers in staat om aan de hand van een afbeelding van een plant, bijpassende informatie toe te kunnen voegen bij het aanmelden van een plant. 
 
 <br>
 
-Afsluitende zin.
+Aan ons de taak, om als team van 4 studenten onze expertise in te zetten om deze functionaliteit te realiseren.
