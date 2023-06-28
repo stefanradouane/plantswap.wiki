@@ -1,5 +1,5 @@
 ### Relatie met briefing.
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "gebruikersbehoeften".
+Te verwachten is de relatie tussen de gebruikersbehoeften, de briefing en hoe wij hierop in zullen spelen.
 
 <br>
 
@@ -13,7 +13,7 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 <br>
 
 ###### Onderbouwing.
-Na het aanmelden van een plant, wordt deze getoond onder de kop "onze collectie" wat een overzicht vormt van alle aangemelde planten. In het overzicht zelf, wordt informatie zoals de "gewone naam", de Latijnse naam en hoe moeilijk de plant te verzorgen is weergegeven. Door op de "lees meer" knop te drukken in dit overzicht wordt de gebruiker doorverwezen naar een pagina waar gedetaillerde informatie over deze plant te zien is, zoals hoe je deze het beste kan verzorgen en wat dit verreist. 
+Na het aanmelden van een plant, wordt deze getoond onder de kop "onze collectie" wat een overzicht vormt van alle aangemelde planten. In het overzicht zelf, wordt informatie zoals de "gewone naam", de Latijnse naam en hoe moeilijk de plant te verzorgen is weergegeven. Door op de "lees meer" knop te drukken in dit overzicht wordt de gebruiker doorverwezen naar een pagina waar gedetailleerde informatie over deze plant te zien is, zoals hoe je deze het beste kan verzorgen en wat dit verreist. 
 
 
 
