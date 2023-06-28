@@ -6,7 +6,6 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 ![...](https://placehold.co/1920x1080)
 
 <br>
-<br>
 
 ###### Concept scherm 1.
 ### Efficiënt planten identificeren.
@@ -15,6 +14,8 @@ In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het ide
 Er is een invoerveld opgemaakt wat bedoelt is voor het 'uploaden' van bestanden en daar vervolgens wat mee te doen. De gebruiker krijgt visueel te zien welke afbeelding er wordt geupload en hoe lang het duurt om de afbeeldingen te 'uploaden', en zodra er minimaal 1 afbeelding is geupload wordt de knop om naar de volgende stap te gaan actief.
 
 Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de huisstijlgids, tinten van deze kleuren te verzadigen en toe te passen op de componenten.
+
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
@@ -28,6 +29,8 @@ Het leek ons verstandig om na het identificeren van de plant de gebruiker nogste
 
 Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de huisstijlgids, tinten van deze kleuren te verzadigen en toe te passen op de componenten.
 
+<br>
+
 ![...](https://placehold.co/1920x1080)
 
 <br>
@@ -39,6 +42,7 @@ In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het aan
 We hebben het huidige formulier uit de "Plant Swap" applictatie als leidraad genomen, en hebben een aantal van deze velden vormgegeven, zodat ze beter aansluiten op de vraag die beantwoord moet worden. Dit is een eerste stap naar een formulier voor het aanmelden van een plant, waarbij we de gebruiker op weg helpen met het beantwoorden van de vragen door opties mee te geven, of door de manier van beantwoorden aan te sturen. 
 
 Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de huisstijlgids, tinten van deze kleuren te verzadigen en toe te passen op de componenten.
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
@@ -52,6 +56,7 @@ In de huidige "Plant Swap" applicatie geeft de gebruiker van de start welke plan
 
 Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de huisstijlgids, tinten van deze kleuren te verzadigen en toe te passen op de componenten.
 
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
@@ -65,6 +70,8 @@ In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het opg
 Wederom hebben we het huidige formulier van de "Plant Swap" applicatie als leidraad aangehouden, en vonden wij dit een goede stap om mee af te sluiten, we hebben dit scherm zo vormgegeven dat het aansluit op de andere schermen. 
 
 Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de huisstijlgids, tinten van deze kleuren te verzadigen en toe te passen op de componenten.
+
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
@@ -80,6 +87,7 @@ Daarnaast hebben we verder geborduurd op het eerste concept van dit scherm, vanu
 
 Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de huisstijlgids, tinten van deze kleuren te verzadigen en toe te passen op de componenten.
 
+<br>
 
 ![...](https://placehold.co/1920x1080)
 
