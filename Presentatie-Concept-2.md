@@ -2,7 +2,7 @@
 Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Presentatie Concept 2".
 <br>
 
-###### Secundaire Titel.
+###### Concept scherm 1.
 ### Efficiënt planten identificeren.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het identificeren van een plant aan de hand van afbeeldingen. 
 
@@ -14,7 +14,7 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-###### Secundaire Titel.
+###### Concept scherm 2.
 ### Het bekijken van de plant resultaten.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het bekijken van de resultaten na het identificeren van een plant. 
 
@@ -26,7 +26,7 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-###### Secundaire Titel.
+###### Concept scherm 3.
 ### Een gebruiksvriendelijk en gestroomlijnd aanmeldproces.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het aanmelden van een plant. 
 
@@ -38,7 +38,7 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-###### Secundaire Titel.
+###### Concept scherm 4.
 ### Een soepele plantenuitwisseling.
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het selecteren van de plant die jij graag zou willen omruilen voor jouw eigen plant. 
 
@@ -51,7 +51,7 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-###### Secundaire Titel.
+###### Concept scherm 5.
 ### Het invullen van jouw persoonlijke gegevens.
 
 In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het opgeven van jouw persoonlijke gegevens. 
@@ -64,19 +64,18 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-###### Secundaire Titel.
-### ...
-...
+###### Concept scherm 6.
+### Verbetering aan het invullen van jouw persoonlijke gegevens.
+In onderstaande afbeelding zijn de schermen te zien, die nodig zijn voor het opgeven van jouw persoonlijke gegevens. 
+
+Wederom hebben we het huidige formulier van de "Plant Swap" applicatie als leidraad aangehouden, en vonden wij dit een goede stap om mee af te sluiten, we hebben dit scherm zo vormgegeven dat het aansluit op de andere schermen. 
+
+Daarnaast hebben we verder geborduurd op het eerste concept van dit scherm, vanuit "interactieontwerp" hebben we het aangeven van jouw ophaaltijd opgedeeld in tijdslots op basis van de openingstijden van de Openbare Bibliotheek Amsterdam.
+
+Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de huisstijlgids, tinten van deze kleuren te verzadigen en toe te passen op de componenten.
+
 
 ![...](https://placehold.co/1920x1080)
 
 <br>
-
-###### Secundaire Titel.
-### ...
-...
-
-![...](https://placehold.co/1920x1080)
-
 <br>
-
