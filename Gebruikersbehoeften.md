@@ -33,7 +33,7 @@ Buurtbewoners voelen zich verbonden met andere bewoners uit de buurt, waar het r
 <br>
 <br>
 
-###### Gebruikersbehoeften vanuit ons als ontwikkelaars.
+##### Gebruikersbehoeften vanuit ons als ontwikkelaars.
 
 <br>
 
