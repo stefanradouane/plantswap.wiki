@@ -3,14 +3,14 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 <br>
 
-###### Secundaire Titel.
-### Primaire Titel.
-...
+###### Gebruikers.
+### Het gezicht achter onze eindgebruikers.
+Tijdens onze kennismaking hebben we gesproken over de eindgebruikers van Plant Swap, een opvallend diverse doelgroep. Om een duidelijk beeld van hen te krijgen en een eenvoudig antwoord te kunnen geven op de vraag "voor wie we dit maken", hebben we een visualisatie gecreëerd.
 
 <br>
 <br>
 
-###### Secundaire Titel.
+###### Eindgebruiker 1.
 ### Jongvolwassen.
 
 ![...](https://placehold.co/1920x1080)
@@ -26,7 +26,7 @@ Lisa is een 22 jaar oude studente die afgelopen schooljaar is begonnen met haar 
 <br>
 <br>
 
-###### Secundaire Titel.
+###### Eindgebruiker 2.
 ### Volwassen.
 
 ![...](https://placehold.co/1920x1080)
@@ -42,7 +42,7 @@ Mark is een 30 jaar oude professor, die in de buurt van de Openbare Bibliotheek 
 <br>
 <br>
 
-###### Secundaire Titel.
+###### Eindgebruiker 3.
 ### Senior.
 
 ![...](https://placehold.co/1920x1080)
