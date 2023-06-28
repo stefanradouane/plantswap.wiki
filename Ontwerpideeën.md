@@ -41,6 +41,8 @@ Vanuit daar leek het ons de beste keuze om daarna een formulier in te vullen met
 ### Fysiek ruilen, digitaal maken.
 Nadat de gebruiker dit formulier heeft ingevuld, navigeert de gebruiker naar het scherm waar het ruilen plaatsvindt. Voorheen was dit de stap waar je mee begon, maar om de gebruiker écht het gevoel te geven dat zijn of haar plant op het punt staat om geruild te worden, hebben we de "interface" daar op afgestemd.  
 
+<br>
+
 ![...](https://placehold.co/1920x1080)
 
 <br>
