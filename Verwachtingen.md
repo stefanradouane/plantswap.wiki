@@ -1,5 +1,5 @@
 ### Verwachtingen.
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Verwachtingen".
+Een overzicht van onze verwachtingen binnen dit project. Dit omvat onder andere het opleveren van een kwalitatief prototype, het vergroten van het aantal plantaanmeldingen en voldoen aan toegankelijkheidsrichtlijnen, evenals het presenteren van iteraties.
 
 <br>
 
