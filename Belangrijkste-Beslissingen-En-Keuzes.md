@@ -1,11 +1,7 @@
 ### Belangrijkste keuzes en beslissingen.
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Belangrijkste keuzes en beslissingen".
+de belangrijkste wijzigingen en keuzes in het ontwerp worden gepresenteerd aan de hand van voorbeelden. Dit omvat onder andere de introductie van een nieuwe letterfamilie, vernieuwde stijlelementen, kleurtoepassingen, het toevoegen van een "Gegevens controleren" scherm en het behoud van speelsheid in het formulier. Deze pagina biedt visualisaties, op de volgende pagina volgt de uitleg.
 
 <br>
-
-###### Secundaire Titel.
-### Inleiding
-...
 
 <br>
 <br>
