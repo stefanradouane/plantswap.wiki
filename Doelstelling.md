@@ -1,15 +1,15 @@
 ### Doelstelling.
-Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoofdstuk "Doelstelling".
+Een overzicht van zowel de primaire als secundaire doelen van het project. Deze doelen omvatten onder andere de ontwikkeling van een "Plant identificeer" functionaliteit, het introduceren van nieuwe stijlelementen, het verbeteren van de ruilervaring en het inspireren van Buurtcampus Oost met creatieve ideeën.
 
 <br>
 
-###### Primaire doel.
+###### Primair doel.
 ### Onze primaire doelstellingen.
 Het overkoepelende doel van dit project.
 
 <br>
 
-###### Primaire doel 1. 
+###### Primair doel 1. 
 Door het ontwikkelen van een "Plant identificeer" functionaliteit voor in het ruilproces van de "Plant Swap" applicatie streven wij naar het uitbreiden  van het aanmelden van een plant. Waardoor de gebruiker eenvoudig bijpassende informatie kan bijvoegen tijdens het aanmelden van een plant.
 
 <br>
