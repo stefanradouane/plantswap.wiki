@@ -3,21 +3,21 @@ Algemene beschrijving van 1 á 2 zinnen, wat de lezer kan verwachten in het hoof
 
 <br>
 
-###### Primaire doel.
+###### Verwachting 1.
 ### Verwachtingen van de opdrachtgever.
-...
+Hieronder staan onze verwachtingen beschreven over onze opdrachtgever.
 
 <br>
 
-###### Verwachting 1 vanuit de opdrachtgever. 
+###### Verwachting 1 van de opdrachtgever. 
 Als derde jaar studenten van de opleiding Communication And Multimedia Design verwacht Mariska van Buurtcampus Oost, dat wij in staat zijn om na vijf weken een prototype op te leveren van de "plant identificeer" functionaliteit, waarvan de kwaliteit te vergelijken is met dat van "professionals" binnen dit vakgebied.
 
 <br>
 <br>
 
-###### Secundair doel.
+###### Verwachting 2.
 ### Verwachtingen betreffende prestaties.
-...
+Hieronder staan onze verwachtingen beschreven over onze prestatie binnen dit project.
 
 <br>
 
@@ -39,7 +39,7 @@ Binnen de vijf weken die wij hebben verwachten wij een prototype op te leveren v
 
 ###### Secundair doel.
 ### Verwachtingen betreffende Feedback.
-...
+Hieronder staan onze verwachtingen beschreven over het ontvangen van feedback.
 
 <br>
 
