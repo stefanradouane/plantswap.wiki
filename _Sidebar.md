@@ -47,11 +47,11 @@
 
 ## Evaluatie en Feedback
 
-[Debriefing En Discussiepunten]() <br>
+[Debriefing En Discussiepunten](https://github.com/stefanradouane/plantswap/wiki/Debriefing-en-discussiepunten) <br>
 
 [Verwerking Van Feedback]() <br>
 
-[Aanpassingen En Iteraties]() <br>
+[Aanpassingen En Iteraties](https://github.com/stefanradouane/plantswap/wiki/Aanpassingen-en-Iteraties) <br>
 
 ## Conclusie 
 
