@@ -15,7 +15,7 @@ Er is een invoerveld opgemaakt wat bedoelt is voor het 'uploaden' van bestanden 
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%201.jpg)
 
 <br>
 
@@ -27,7 +27,7 @@ Het leek ons verstandig om na het identificeren van de plant de gebruiker nogste
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%202.jpg)
 
 <br>
 
@@ -39,7 +39,7 @@ We hebben het huidige formulier uit de "Plant Swap" applictatie als leidraad gen
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%203.jpg)
 
 <br>
 
@@ -51,7 +51,7 @@ In de huidige "Plant Swap" applicatie geeft de gebruiker van de start welke plan
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%204.jpg)
 
 <br>
 
@@ -63,7 +63,7 @@ Wederom hebben we het huidige formulier van de "Plant Swap" applicatie als leidr
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%205.jpg)
 
 <br>
 <br>
