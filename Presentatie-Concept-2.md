@@ -15,7 +15,7 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%201.jpg)
 
 <br>
 
@@ -29,7 +29,7 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%202.jpg)
 
 <br>
 
@@ -42,7 +42,7 @@ We hebben het huidige formulier uit de "Plant Swap" applictatie als leidraad gen
 Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de huisstijlgids, tinten van deze kleuren te verzadigen en toe te passen op de componenten.
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%203.jpg)
 
 <br>
 
@@ -56,7 +56,7 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%204.jpg)
 
 <br>
 
@@ -71,7 +71,7 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%205.jpg)
 
 <br>
 
@@ -87,7 +87,7 @@ Als extrá laag hierover hebben we geprobeerd om op basis van de kleuren uit de 
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%206.jpg)
 
 <br>
 <br>
