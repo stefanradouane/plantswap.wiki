@@ -35,7 +35,7 @@ De Buurtcampus maakt kennis toegankelijk voor iedereen, stimuleert levenslang le
 
 
 ###### Opdrachtomschrijving.
-### Primaire Titel.
+### Het verrijken van de huidige applicatie.
 Buurtcampus Oost wil een Plant Identifier functionaliteit ontwikkelen en implementeren voor de binnenkort te lanceren Plant Swap website. 
 Deze functionaliteit stelt gebruikers in staat om aan de hand van een foto van een stekje of een plant meer informatie te vinden, zodat ze relevante gegevens kunnen toevoegen bij het uploaden van het stekje.
 
