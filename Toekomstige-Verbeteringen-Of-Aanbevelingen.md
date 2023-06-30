@@ -1,5 +1,5 @@
 ### Toekomstige verbeteringen en- of aanbevelingen.
-...
+Datgene wat wij onze opdrachtgever graag mee willen geven.
 
 <br>
 <br>
@@ -24,15 +24,6 @@ Maak voor de "Plant Swap" applicatie gebruik van de letter gebruikte letter "GT 
 ###### Toekomstige verbetering 1.
 Het huidige ontwerp is voornamelijk ontworpen voor mobiele apparaten, en "responsive" zodat de functionaliteit in takt blijft. Een toekomstige verbetering zou zijn om de componenten binnen het ontwerp schaalbaar te maken, zodat deze geoptimaliseerd zijn voor de verschillende schermgroottes. 
 
-<br>
-<br>
-
-### Aanbevelingen gericht op de techniek.
-
-###### Aanbeveling 1.
-...
-
-<br>
 <br>
 
 
