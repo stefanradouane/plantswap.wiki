@@ -6,7 +6,6 @@
 [Achtergrondinformatie](https://github.com/stefanradouane/plantswap/wiki/Achtergrondinformatie) <br>
 
 [Briefing](https://github.com/stefanradouane/plantswap/wiki/Briefing) <br>
-[Debriefing](https://github.com/stefanradouane/plantswap/wiki/Debriefing) <br>
 
 [Plan Van Aanpak](https://github.com/stefanradouane/plantswap/wiki/Plan-Van-Aanpak) <br>
 
@@ -47,15 +46,9 @@
 
 ## Evaluatie en Feedback
 
-[Debriefing En Discussiepunten](https://github.com/stefanradouane/plantswap/wiki/Debriefing-en-discussiepunten) <br>
-
-[Verwerking Van Feedback]() <br>
-
-[Aanpassingen En Iteraties](https://github.com/stefanradouane/plantswap/wiki/Aanpassingen-en-Iteraties) <br>
+[Debriefing](https://github.com/stefanradouane/plantswap/wiki/Debriefing) <br>
 
 ## Conclusie 
-
-[Samenvatting Belangrijke Punten En Inzichten]() <br>
 
 [Toekomstige Verbeteringen Of Aanbevelingen](https://github.com/stefanradouane/plantswap/wiki/Toekomstige-Verbeteringen-Of-Aanbevelingen) <br>
 
