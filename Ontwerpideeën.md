@@ -11,19 +11,11 @@ De huidige flow van de "Plant Swap" applicatie, fungeerde als leidraad vanuit de
 
 <br>
 
-![...](https://placehold.co/1920x1080)
-
-<br>
-
 ###### Ontwerpidee 2.
 ### Gebruikersregie tijdens identificatie.
 Vanaf de start vinden wij het belangrijk dat ondanks dat er een "plant identificeer" functionaliteit is geimplementeerd, de gebruiker als expert wordt gezien en totale regie heeft over zijn of haar keuzes. Vandaar dat de gebruiker na het identificeren van de plant niet direct naar de geïdentificeerde plant wordt genavigeerd, maar naar een overzicht met resultaten en hoeveel deze resultaten aansluiten op de door de gebruiker toegevoegde afbeeldingen.
 
 Vanuit dit scherm kan de gebruiker alsnog zelf de keuze maken, welke plant er aangemeld moet worden. 
-
-<br>
-
-![...](https://placehold.co/1920x1080)
 
 <br>
 
@@ -33,17 +25,9 @@ Vanuit daar leek het ons de beste keuze om daarna een formulier in te vullen met
 
 <br>
 
-![...](https://placehold.co/1920x1080)
-
-<br>
-
 ###### Ontwerpidee 4.
 ### Fysiek ruilen, digitaal maken.
 Nadat de gebruiker dit formulier heeft ingevuld, navigeert de gebruiker naar het scherm waar het ruilen plaatsvindt. Voorheen was dit de stap waar je mee begon, maar om de gebruiker écht het gevoel te geven dat zijn of haar plant op het punt staat om geruild te worden, hebben we de "interface" daar op afgestemd.  
-
-<br>
-
-![...](https://placehold.co/1920x1080)
 
 <br>
 
@@ -53,17 +37,9 @@ Na het selecteren van de plant, waarmee de gebruiker wil ruilen wordt deze doorg
 
 <br>
 
-![...](https://placehold.co/1920x1080)
-
-<br>
-
 ###### Ontwerpidee 6.
 ### Van aanmelding tot gedetailleerde weergave.
 Na het afronden hiervan, is de gebruiker zijn plant aangemeld en krijgt deze een plek in het overzicht, en een doorverwijzing naar een eigen detailpagina. Aangezien iedere plant, uniek is door haar vorm en kleur, is dat iets wat wij wilde doorgeven in de detailpagina van een plant. Zo zal de achtergrondkleur van de "header" worden bepaald aan de hand van de meest prominente kleur van de plant. 
-
-<br>
-
-![...](https://placehold.co/1920x1080)
 
 <br>
 <br>
